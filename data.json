@@ -1532,5 +1532,17 @@
     "status": "active",
     "operator": "Fluidstack",
     "id": 129
+  },
+  {
+    "name": "Nscale - Sines Portugal",
+    "lat": 37.957,
+    "lng": -8.866,
+    "load": "33MW",
+    "source": "REN + Solar + Wind",
+    "desc": "Nscale Sines Start Campus, 포르투갈. 17개 계약 중 가동 5개 중 하나",
+    "type": "NEOCLOUD",
+    "status": "active",
+    "operator": "Nscale",
+    "id": 130
   }
 ]
