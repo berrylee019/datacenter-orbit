@@ -1544,5 +1544,17 @@
     "status": "active",
     "operator": "Nscale",
     "id": 130
+  },
+  {
+    "name": "CoreWeave - Denton TX (Core Scientific 임차)",
+    "lat": 33.2148,
+    "lng": -97.1331,
+    "load": "600MW",
+    "source": "Core Scientific Denton Campus + ERCOT Grid",
+    "desc": "CoreWeave 최대 임차 거점 중 하나, Denton TX. 건물주는 Core Scientific, 임차인은 CoreWeave. 49개 중 대표 거점",
+    "type": "NEOCLOUD",
+    "status": "active",
+    "operator": "CoreWeave",
+    "id": 131
   }
 ]
