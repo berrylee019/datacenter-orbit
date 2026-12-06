@@ -1,19 +1,6 @@
 {
-  "last_updated": "2026-12-05T07:22:12.937349+00:00",
+  "last_updated": "2026-12-06T07:09:23.638111+00:00",
   "total_count": 131,
-  "newly_added": [
-    {
-      "name": "CoreWeave - Denton TX (Core Scientific 임차)",
-      "lat": 33.2148,
-      "lng": -97.1331,
-      "load": "600MW",
-      "source": "Core Scientific Denton Campus + ERCOT Grid",
-      "desc": "CoreWeave 최대 임차 거점 중 하나, Denton TX. 건물주는 Core Scientific, 임차인은 CoreWeave. 49개 중 대표 거점",
-      "type": "NEOCLOUD",
-      "status": "active",
-      "operator": "CoreWeave",
-      "id": 131
-    }
-  ],
-  "korean_time": "2026-12-05 07:22 KST"
+  "newly_added": [],
+  "korean_time": "2026-12-06 07:09 KST"
 }
