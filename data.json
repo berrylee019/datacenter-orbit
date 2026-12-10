@@ -1556,5 +1556,17 @@
     "status": "active",
     "operator": "CoreWeave",
     "id": 131
+  },
+  {
+    "name": "Nebius - Mantsala Finland",
+    "lat": 60.6333,
+    "lng": 25.3236,
+    "load": "75MW",
+    "source": "Fingrid + Hydro",
+    "desc": "Nebius 플래그십 자가 데이터센터, Mantsala Finland. EU 소버린 AI 거점",
+    "type": "NEOCLOUD",
+    "status": "active",
+    "operator": "Nebius",
+    "id": 132
   }
 ]

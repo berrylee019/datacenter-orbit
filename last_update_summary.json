@@ -1,6 +1,19 @@
 {
-  "last_updated": "2026-12-09T10:58:50.886845+00:00",
-  "total_count": 131,
-  "newly_added": [],
-  "korean_time": "2026-12-09 10:58 KST"
+  "last_updated": "2026-12-10T14:12:50.957857+00:00",
+  "total_count": 132,
+  "newly_added": [
+    {
+      "name": "Nebius - Mantsala Finland",
+      "lat": 60.6333,
+      "lng": 25.3236,
+      "load": "75MW",
+      "source": "Fingrid + Hydro",
+      "desc": "Nebius 플래그십 자가 데이터센터, Mantsala Finland. EU 소버린 AI 거점",
+      "type": "NEOCLOUD",
+      "status": "active",
+      "operator": "Nebius",
+      "id": 132
+    }
+  ],
+  "korean_time": "2026-12-10 14:12 KST"
 }
